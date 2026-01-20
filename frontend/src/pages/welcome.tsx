@@ -140,14 +140,9 @@ const Welcome: React.FC = () => {
 
             {/* Header */}
             <header className="relative z-50 flex items-center justify-between px-6 py-5 md:px-10 lg:px-16 w-full">
-                <div className="flex items-center gap-3 text-white">
-                    <div className="size-8" style={{ color: primaryColor }}>
-                        <svg className="w-full h-full" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
-                            <path
-                                d="M4 42.4379C4 42.4379 14.0962 36.0744 24 41.1692C35.0664 46.8624 44 42.2078 44 42.2078L44 7.01134C44 7.01134 35.068 11.6577 24.0031 5.96913C14.0971 0.876274 4 7.27094 4 7.27094L4 42.4379Z"
-                                fill="currentColor"
-                            />
-                        </svg>
+                <div className="flex items-center text-white">
+                    <div className="w-12 h-12">
+                        <img src="/Logo.png" alt="Optivue Logo" className="w-full h-full object-contain" />
                     </div>
                     <h2 className="text-white text-xl font-bold tracking-tight">Optivue.ai</h2>
                 </div>
@@ -170,9 +165,7 @@ const Welcome: React.FC = () => {
                             boxShadow: `0 0 30px ${primaryColor}4D`
                         }}
                     >
-                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style={{ color: primaryColor }}>
-                            <path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" fill="currentColor" />
-                        </svg>
+                        <img src="/Logo.png" alt="Logo" className="w-15 h-10" />
                     </div>
 
                     <div className="space-y-4 max-w-2xl">
@@ -194,7 +187,7 @@ const Welcome: React.FC = () => {
 
                     <div className="flex flex-col sm:flex-row gap-4 w-full justify-center">
                         <button
-                            className="group relative overflow-hidden flex min-w-[140px] cursor-pointer items-center justify-center rounded-xl h-12 px-8 text-white text-base font-bold transition-all"
+                            className="group relative overflow-hidden flex min-w-35 cursor-pointer items-center justify-center rounded-xl h-12 px-8 text-white text-base font-bold transition-all"
                             style={{
                                 backgroundColor: primaryColor,
                                 boxShadow: `0 0 20px ${primaryColor}66`
@@ -212,7 +205,7 @@ const Welcome: React.FC = () => {
                             <svg className="relative z-10 group-hover:translate-x-1 transition-transform" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z" fill="currentColor" />
                             </svg>
-                            <div className="absolute inset-0 -translate-x-full group-hover:translate-x-0 bg-gradient-to-r from-transparent via-white/20 to-transparent transition-transform duration-500 skew-x-12"></div>
+                            <div className="absolute inset-0 -translate-x-full group-hover:translate-x-0 bg-linear-to-r from-transparent via-white/20 to-transparent transition-transform duration-500 skew-x-12"></div>
                         </button>
                     </div>
                 </div>
