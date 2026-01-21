@@ -50,6 +50,21 @@ body {
   }
 }
 
+@keyframes float-smooth {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px);
+  }
+  25% {
+    transform: translateY(-15px) translateX(10px);
+  }
+  50% {
+    transform: translateY(-8px) translateX(-10px);
+  }
+  75% {
+    transform: translateY(-18px) translateX(5px);
+  }
+}
+
 @keyframes pulse-glow {
 
   0%,
@@ -68,6 +83,10 @@ body {
 
 .animate-float-medium {
   animation: float 6s ease-in-out infinite;
+}
+
+.animate-float-smooth {
+  animation: float-smooth 12s ease-in-out infinite;
 }
 
 .animate-pulse-glow {
