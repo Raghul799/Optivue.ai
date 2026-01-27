@@ -204,6 +204,7 @@ const Welcome: React.FC = () => {
 
                     <div className="flex flex-col sm:flex-row gap-4 w-full justify-center">
                         <button
+                            onClick={() => window.location.hash = 'story'}
                             className="group relative overflow-hidden flex min-w-35 cursor-pointer items-center justify-center rounded-xl h-12 px-8 text-white text-base font-bold transition-all"
                             style={{
                                 backgroundColor: primaryColor,
