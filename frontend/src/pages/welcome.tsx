@@ -1,6 +1,10 @@
 import React, { useState, useEffect, useRef } from 'react';
 
-const Welcome: React.FC = () => {
+interface WelcomeProps {
+  onNext?: () => void;
+}
+
+const Welcome: React.FC<WelcomeProps> = ({ onNext }) => {
     const primaryColor = '#137fec';
     const bgDark = '#101922';
 
@@ -161,7 +165,7 @@ const Welcome: React.FC = () => {
 
             {/* Header */}
             <header className="relative z-50 flex items-center justify-between px-6 py-5 md:px-10 lg:px-16 w-full">
-                <div className="flex items-center text-white">
+                <div className="flex items-center gap-3 text-white">
                     <div className="w-12 h-12">
                         <img src="/Logo.png" alt="Optivue Logo" className="w-full h-full object-contain" />
                     </div>
@@ -204,7 +208,8 @@ const Welcome: React.FC = () => {
 
                     <div className="flex flex-col sm:flex-row gap-4 w-full justify-center">
                         <button
-                            className="group relative overflow-hidden flex min-w-35 cursor-pointer items-center justify-center rounded-xl h-12 px-8 text-white text-base font-bold transition-all"
+                            onClick={onNext}
+                            className="group relative overflow-hidden flex min-w-35 cursor-pointer items-center justify-center rounded-xl h-12 px-8 text-white text-base font-bold transition-all hover:scale-[1.02] active:scale-[0.98]"
                             style={{
                                 backgroundColor: primaryColor,
                                 boxShadow: `0 0 20px ${primaryColor}66`
